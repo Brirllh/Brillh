@@ -26,6 +26,7 @@ Linkedin:https://www.linkedin.com/in/gabriel-henrique-5252b540b?utm_source=share
   <!---->
 </div>
 
+src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> thanks </h1>
 
 <p align="center">
   <img width="220" height="165" alt="family-guy-looney-tunes" src="https://github.com/user-attachments/assets/6ad5b21c-3463-4411-acdf-07c34271256e" />
