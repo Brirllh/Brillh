@@ -2,7 +2,7 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm The Gabriell</h1>
 
 <p align="center">
-  <img width="450" alt="spongebob-work" src="https://github.com" />
+  <img width="100%" alt="spongebob-work" src="https://github.com" />
 </p>
 
 
