@@ -1,7 +1,6 @@
 # Brillh
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm The Gabriell</h1>
 
-<h1 align="center">Hey <img src="https://githubusercontent.com" height="30px" width="30px"> I'm The Gabriell!</h1>
 
 <div align="center">
   <img width="500" height="281" alt="image" src="https://github.com" />
