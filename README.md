@@ -27,3 +27,7 @@ Linkedin:https://www.linkedin.com/in/gabriel-henrique-5252b540b?utm_source=share
 </div>
 
 <p align="center"><sub>The Octocat · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=octocat">GitSkins</a></sub></p>
+
+<img width="220" height="165" alt="family-guy-looney-tunes" src="https://github.com/user-attachments/assets/6ad5b21c-3463-4411-acdf-07c34271256e" />
+
+
