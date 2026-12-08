@@ -28,5 +28,6 @@ Linkedin:https://www.linkedin.com/in/gabriel-henrique-5252b540b?utm_source=share
 
 
 <p align="center">
-  <img width="220" height="165" alt="family-guy-looney-tunes" src="https://github.com/user-attachments/assets/6ad5b21c-3463-4411-acdf-07c34271256e" />
+  <img width="450" alt="family-guy-looney-tunes" src="https://github.com" />
 </p>
+
