@@ -3,9 +3,7 @@
 
 <img width="220" height="165" alt="spongebob-work" src="https://github.com/user-attachments/assets/9da05b02-2a62-4a83-bdda-760d2a41d3fe" />
 
-<div align="center">
-  <img width="500" height="281" alt="image" src="https://github.com" />
-</div>
+
 
 ## 📌 About Me
 - 💡 <em>✏️ just an IT student at SENAI.</em>
