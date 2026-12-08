@@ -8,9 +8,9 @@
 
 
 ## 🔗 Connect with Me
-gabriellhcf@gmail.com
+E-mail:gabriellhcf@gmail.com
 
-Linkedin: https://www.linkedin.com/in/gabriel-henrique-5252b540b?utm_source=share_via&utm_content=profile&utm_medium=member_android
+Linkedin:https://www.linkedin.com/in/gabriel-henrique-5252b540b?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=octocat&theme=github-dark&mode=dark" />
