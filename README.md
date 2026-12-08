@@ -1,5 +1,5 @@
 # Brillh
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm The Gabriell</h1>
+<h1 align="center">hi <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm The Gabriell</h1>
 
 <p align="center">
   <img width="450" alt="spongebob-work" src="https://github.com/user-attachments/assets/9da05b02-2a62-4a83-bdda-760d2a41d3fe" />
